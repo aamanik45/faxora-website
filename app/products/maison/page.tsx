@@ -1,175 +1,175 @@
 "use client";
 import Link from "next/link";
 import {
-    ArrowLeft,
-    ArrowUpRight,
-    Check,
-    ChefHat,
-    ShoppingBag,
-    CalendarDays,
-    LayoutDashboard,
-    Smartphone,
-    Palette,
+  ArrowLeft,
+  ArrowUpRight,
+  Check,
+  ChefHat,
+  ShoppingBag,
+  CalendarDays,
+  LayoutDashboard,
+  Smartphone,
+  Palette,
 } from "lucide-react";
 
 const features = [
-    {
-        icon: ChefHat,
-        title: "Beautiful digital menu",
-        description: "Organized food categories, dish photography, descriptions and pricing.",
-    },
-    {
-        icon: ShoppingBag,
-        title: "Online ordering",
-        description: "Interactive cart and convenient WhatsApp order integration.",
-    },
-    {
-        icon: CalendarDays,
-        title: "Table reservations",
-        description: "A simple reservation experience for restaurant customers.",
-    },
-    {
-        icon: LayoutDashboard,
-        title: "Admin dashboard",
-        description: "Manage menu items, prices, descriptions and food images.",
-    },
-    {
-        icon: Smartphone,
-        title: "Responsive design",
-        description: "A polished experience across desktop, tablet and mobile.",
-    },
-    {
-        icon: Palette,
-        title: "Customizable branding",
-        description: "Adapt the colors, logo, content and identity to your business.",
-    },
+  {
+    icon: ChefHat,
+    title: "Beautiful digital menu",
+    description: "Organized food categories, dish photography, descriptions and pricing.",
+  },
+  {
+    icon: ShoppingBag,
+    title: "Online ordering",
+    description: "Interactive cart and convenient WhatsApp order integration.",
+  },
+  {
+    icon: CalendarDays,
+    title: "Table reservations",
+    description: "A simple reservation experience for restaurant customers.",
+  },
+  {
+    icon: LayoutDashboard,
+    title: "Admin dashboard",
+    description: "Manage menu items, prices, descriptions and food images.",
+  },
+  {
+    icon: Smartphone,
+    title: "Responsive design",
+    description: "A polished experience across desktop, tablet and mobile.",
+  },
+  {
+    icon: Palette,
+    title: "Customizable branding",
+    description: "Adapt the colors, logo, content and identity to your business.",
+  },
 ];
 
 export default function MaisonProductPage() {
-    return (
-        <main className="maison-product">
-            <nav className="mp-nav">
-                <Link href="/" className="mp-brand">FAXORA<span>.</span></Link>
-                <Link href="/#products" className="mp-back">
-                    <ArrowLeft size={16} /> Back to collection
-                </Link>
-            </nav>
+  return (
+    <main className="maison-product">
+      <nav className="mp-nav">
+        <Link href="/" className="mp-brand">FAXORA<span>.</span></Link>
+        <Link href="/#products" className="mp-back">
+          <ArrowLeft size={16} /> Back to collection
+        </Link>
+      </nav>
 
-            <section className="mp-hero">
-                <div className="mp-copy">
-                    <span className="mp-label">WEBSITE COLLECTION / PRODUCT 01</span>
-                    <h1>MAISON<span>.</span></h1>
-                    <p className="mp-subtitle">A restaurant experience, beautifully designed.</p>
-                    <p className="mp-description">
-                        A luxury multi-cuisine restaurant website built to showcase your
-                        food, welcome customers and make ordering easier.
-                    </p>
+      <section className="mp-hero">
+        <div className="mp-copy">
+          <span className="mp-label">WEBSITE COLLECTION / PRODUCT 01</span>
+          <h1>MAISON<span>.</span></h1>
+          <p className="mp-subtitle">A restaurant experience, beautifully designed.</p>
+          <p className="mp-description">
+            A luxury multi-cuisine restaurant website built to showcase your
+            food, welcome customers and make ordering easier.
+          </p>
 
-                    <div className="mp-actions">
-                        <a href="http://localhost:5173" target="_blank" rel="noreferrer" className="mp-primary">
-                            Explore live demo <ArrowUpRight size={17} />
-                        </a>
-                        <Link href="/#contact" className="mp-secondary">
-                            Get this website
-                        </Link>
-                    </div>
+          <div className="mp-actions">
+            <a href="https://faxora-maison-demo-1in5-psi.vercel.app/" target="_blank" rel="noreferrer" className="mp-primary">
+              Explore live demo <ArrowUpRight size={17} />
+            </a>
+            <Link href="/#contact" className="mp-secondary">
+              Get this website
+            </Link>
+          </div>
 
-                    <span className="mp-availability">AVAILABLE FOR CUSTOMIZATION</span>
-                </div>
+          <span className="mp-availability">AVAILABLE FOR CUSTOMIZATION</span>
+        </div>
 
-                <div className="mp-preview">
-                    <div className="mp-preview-top">
-                        <span>MAISON / WEBSITE PREVIEW</span>
-                        <span>01 — 01</span>
-                    </div>
-                    <div className="mp-preview-image">
-                        <div className="mp-preview-overlay">
-                            <span>THE ART OF DINING</span>
-                            <strong>Good food.<br />Beautifully lived.</strong>
-                            <small>AN INTIMATE CELEBRATION OF FLAVOUR</small>
-                        </div>
-                    </div>
-                </div>
-            </section>
+        <div className="mp-preview">
+          <div className="mp-preview-top">
+            <span>MAISON / WEBSITE PREVIEW</span>
+            <span>01 — 01</span>
+          </div>
+          <div className="mp-preview-image">
+            <div className="mp-preview-overlay">
+              <span>THE ART OF DINING</span>
+              <strong>Good food.<br />Beautifully lived.</strong>
+              <small>AN INTIMATE CELEBRATION OF FLAVOUR</small>
+            </div>
+          </div>
+        </div>
+      </section>
 
-            <section className="mp-gallery">
-                <div className="mp-gallery-heading">
-                    <span className="mp-label">A CLOSER LOOK AT MAISON</span>
-                    <h2>Designed beautifully.<br />Built for business.</h2>
-                    <p>Explore the real experience behind the Maison restaurant website.</p>
-                </div>
+      <section className="mp-gallery">
+        <div className="mp-gallery-heading">
+          <span className="mp-label">A CLOSER LOOK AT MAISON</span>
+          <h2>Designed beautifully.<br />Built for business.</h2>
+          <p>Explore the real experience behind the Maison restaurant website.</p>
+        </div>
 
-                <div className="mp-gallery-grid">
-                    <article className="mp-gallery-card mp-gallery-wide">
-                        <img
-                            src="/products/maison/homepage.png"
-                            alt="Maison restaurant homepage"
-                        />
-                        <div className="mp-gallery-caption">
-                            <span>01 / THE EXPERIENCE</span>
-                            <h3>Elegant restaurant homepage</h3>
-                        </div>
-                    </article>
+        <div className="mp-gallery-grid">
+          <article className="mp-gallery-card mp-gallery-wide">
+            <img
+              src="/products/maison/homepage.png"
+              alt="Maison restaurant homepage"
+            />
+            <div className="mp-gallery-caption">
+              <span>01 / THE EXPERIENCE</span>
+              <h3>Elegant restaurant homepage</h3>
+            </div>
+          </article>
 
-                    <article className="mp-gallery-card">
-                        <img
-                            src="/products/maison/menu.png"
-                            alt="Maison restaurant digital menu"
-                        />
-                        <div className="mp-gallery-caption">
-                            <span>02 / THE MENU</span>
-                            <h3>Beautiful digital menu</h3>
-                        </div>
-                    </article>
+          <article className="mp-gallery-card">
+            <img
+              src="/products/maison/menu.png"
+              alt="Maison restaurant digital menu"
+            />
+            <div className="mp-gallery-caption">
+              <span>02 / THE MENU</span>
+              <h3>Beautiful digital menu</h3>
+            </div>
+          </article>
 
-                    <article className="mp-gallery-card">
-                        <img
-                            src="/products/maison/admin.png"
-                            alt="Maison restaurant admin dashboard"
-                        />
-                        <div className="mp-gallery-caption">
-                            <span>03 / MANAGEMENT</span>
-                            <h3>Restaurant admin dashboard</h3>
-                        </div>
-                    </article>
-                </div>
-            </section>
+          <article className="mp-gallery-card">
+            <img
+              src="/products/maison/admin.png"
+              alt="Maison restaurant admin dashboard"
+            />
+            <div className="mp-gallery-caption">
+              <span>03 / MANAGEMENT</span>
+              <h3>Restaurant admin dashboard</h3>
+            </div>
+          </article>
+        </div>
+      </section>
 
-            <section className="mp-section">
-                <span className="mp-label">WHAT'S INCLUDED</span>
-                <h2>Everything your restaurant needs to stand out.</h2>
-                <div className="mp-features">
-                    {features.map((feature) => {
-                        const Icon = feature.icon;
-                        return (
-                            <article className="mp-feature" key={feature.title}>
-                                <Icon size={23} />
-                                <h3>{feature.title}</h3>
-                                <p>{feature.description}</p>
-                            </article>
-                        );
-                    })}
-                </div>
-            </section>
+      <section className="mp-section">
+        <span className="mp-label">WHAT'S INCLUDED</span>
+        <h2>Everything your restaurant needs to stand out.</h2>
+        <div className="mp-features">
+          {features.map((feature) => {
+            const Icon = feature.icon;
+            return (
+              <article className="mp-feature" key={feature.title}>
+                <Icon size={23} />
+                <h3>{feature.title}</h3>
+                <p>{feature.description}</p>
+              </article>
+            );
+          })}
+        </div>
+      </section>
 
-            <section className="mp-bottom">
-                <span className="mp-label">YOUR BUSINESS. YOUR IDENTITY.</span>
-                <h2>Love the design? Let's make it yours.</h2>
-                <p>
-                    We'll customize the website with your restaurant name, branding,
-                    menu, contact details and business requirements.
-                </p>
-                <Link href="/#contact" className="mp-primary">
-                    Request this website <ArrowUpRight size={17} />
-                </Link>
-            </section>
+      <section className="mp-bottom">
+        <span className="mp-label">YOUR BUSINESS. YOUR IDENTITY.</span>
+        <h2>Love the design? Let's make it yours.</h2>
+        <p>
+          We'll customize the website with your restaurant name, branding,
+          menu, contact details and business requirements.
+        </p>
+        <Link href="/#contact" className="mp-primary">
+          Request this website <ArrowUpRight size={17} />
+        </Link>
+      </section>
 
-            <footer className="mp-footer">
-                <Link href="/" className="mp-brand">FAXORA<span>.</span></Link>
-                <span>Digital experiences, thoughtfully built.</span>
-            </footer>
+      <footer className="mp-footer">
+        <Link href="/" className="mp-brand">FAXORA<span>.</span></Link>
+        <span>Digital experiences, thoughtfully built.</span>
+      </footer>
 
-            <style jsx>{`
+      <style jsx>{`
         .maison-product {
           min-height: 100vh;
           background: #0b0d12;
@@ -403,6 +403,6 @@ export default function MaisonProductPage() {
     }
 }
       `}</style>
-        </main>
-    );
+    </main>
+  );
 }
