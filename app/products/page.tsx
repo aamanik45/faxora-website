@@ -94,7 +94,7 @@ export default function ProductsPage() {
                             </Link>
 
                             <a
-                                href="http://localhost:5173"
+                                href="https://faxora-maison-demo-1in5-psi.vercel.app/"
                                 target="_blank"
                                 rel="noreferrer"
                                 className="product-action"
