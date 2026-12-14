@@ -2,8 +2,8 @@
 @import "tailwindcss";
 
 :root {
-    --bg: #070b16;
-    --panel: #0d1424;
+    --bg: #532e8f;
+    --panel: #714099;
     --text: #f4f6fb;
     --muted: #9aa6bd;
     --line: rgba(164, 184, 220, .14);
