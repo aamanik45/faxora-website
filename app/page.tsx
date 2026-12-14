@@ -5,10 +5,34 @@ import Image from "next/image";
 import { ArrowUpRight, Menu, X, Code2, Smartphone, Boxes, Cloud, Sparkles, MoveUpRight, CheckCircle2, Mail, Globe2, Layers3 } from "lucide-react";
 
 const services = [
-  { icon: Code2, number: "01", title: "Web development", desc: "Fast, thoughtful websites and web applications that turn visitors into customers.", tags: ["Business websites", "Web apps", "E-commerce"] },
-  { icon: Smartphone, number: "02", title: "Mobile applications", desc: "Useful, intuitive mobile experiences designed for the way people live and work.", tags: ["iOS & Android", "Flutter", "App development"] },
-  { icon: Boxes, number: "03", title: "Digital products", desc: "From the first idea to a polished product, we help bring useful software to life.", tags: ["SaaS products", "MVPs", "Automation"] },
-  { icon: Cloud, number: "04", title: "Cloud & backend", desc: "Reliable foundations, integrations and infrastructure to keep your product moving.", tags: ["APIs", "Firebase", "Cloud systems"] },
+  {
+    icon: Code2,
+    number: "01",
+    title: "Web development",
+    desc: "High-performing business websites, e-commerce stores and custom web applications built to attract customers and grow your business.",
+    tags: ["Business websites", "Web applications", "E-commerce"],
+  },
+  {
+    icon: Smartphone,
+    number: "02",
+    title: "Mobile applications",
+    desc: "Modern Android and iOS applications designed to deliver smooth experiences and solve real business problems.",
+    tags: ["Android & iOS", "Flutter", "Custom apps"],
+  },
+  {
+    icon: Boxes,
+    number: "03",
+    title: "Digital products",
+    desc: "Turn your ideas into useful digital products, from startup MVPs and SaaS platforms to business automation systems.",
+    tags: ["SaaS platforms", "MVP development", "Automation"],
+  },
+  {
+    icon: Cloud,
+    number: "04",
+    title: "Cloud & backend",
+    desc: "Build a reliable foundation with secure APIs, database integrations and scalable backend infrastructure.",
+    tags: ["API development", "Firebase", "Cloud systems"],
+  },
 ];
 
 const projects = [
