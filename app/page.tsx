@@ -72,7 +72,18 @@ export default function Home() {
         </div>
         <div className="hero-art" aria-label="Abstract FAXORA digital design illustration">
           <div className="orbit orbit-a" /><div className="orbit orbit-b" /><div className="orbit orbit-c" />
-          <div className="art-glow" /><div className="art-core"><span className="core-f">F</span><span className="core-caption">MAKE IT<br />MATTER<span>.</span></span></div>
+          <div className="art-glow" />
+
+          <div className="art-core">
+            <Image
+              src="/faxora-logo.png"
+              alt="FAXORA logo"
+              width={240}
+              height={180}
+              priority
+              className="hero-brand-logo"
+            />
+          </div>
           <div className="float-card card-top"><Sparkles size={15} /><span>Ideas, engineered.</span></div>
           <div className="float-card card-bottom"><span className="live-dot" /> <span>Building what&apos;s next</span></div>
           <div className="art-cross cross-one">✳</div><div className="art-cross cross-two">✳</div>
