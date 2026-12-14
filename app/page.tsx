@@ -36,11 +36,31 @@ const services = [
 ];
 
 const projects = [
-  { type: "WEB APPLICATION", name: "Campus Connect", desc: "A smarter way to keep students and campus communities connected.", cls: "project-blue", mark: "CC", status: "Concept project" },
-  { type: "E-COMMERCE", name: "Forma Store", desc: "A clean shopping experience built around products and people.", cls: "project-violet", mark: "FORMA", status: "Concept project" },
-  { type: "MOBILE APP", name: "RouteFlow", desc: "A delivery and live-tracking experience made simple.", cls: "project-cyan", mark: "RF", status: "Concept project" },
+  {
+    type: "WEB APPLICATION",
+    name: "Campus Connect",
+    desc: "A smarter way to keep students and campus communities connected.",
+    cls: "project-blue",
+    mark: "CC",
+    status: "Concept project",
+  },
+  {
+    type: "E-COMMERCE",
+    name: "Forma Store",
+    desc: "A clean shopping experience built around products and people.",
+    cls: "project-violet",
+    mark: "FORMA",
+    status: "Concept project",
+  },
+  {
+    type: "MOBILE APP",
+    name: "RouteFlow",
+    desc: "A delivery and live-tracking experience made simple.",
+    cls: "project-cyan",
+    mark: "RF",
+    status: "Concept project",
+  },
 ];
-
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [sent, setSent] = useState(false);
@@ -149,8 +169,141 @@ export default function Home() {
             Each one demonstrates how we approach design, technology and
             meaningful digital experiences.
           </p></div>
-        <div className="project-grid">{projects.map(p => <article className="project-card" key={p.name}><div className={`project-visual ${p.cls}`}><div className="project-window"><div className="window-dots"><i /><i /><i /></div><div className="mock-brand">{p.mark}</div><div className="mock-lines"><i /><i /><i /></div><div className="mock-blocks"><i /><i /><i /></div></div><span className="project-arrow"><ArrowUpRight size={19} /></span></div><div className="project-meta"><span>{p.type}</span><span className="concept-label">{p.status}</span></div><h3>{p.name}</h3><p>{p.desc}</p></article>)}</div>
+
+        <div className="project-grid">
+          {projects.map((p) => (
+            <article className="project-card" key={p.name}>
+              <div className={`project-visual ${p.cls}`}>
+                {p.name === "Campus Connect" ? (
+                  <div className="campus-dashboard">
+                    <aside className="campus-sidebar">
+                      <div className="campus-logo">CC</div>
+                      <span className="campus-side-label">CAMPUS</span>
+                      <span className="campus-nav active">Overview</span>
+                      <span className="campus-nav">My Courses</span>
+                      <span className="campus-nav">Schedule</span>
+                      <span className="campus-nav">Messages</span>
+                    </aside>
+
+                    <div className="campus-main">
+                      <div className="campus-topbar">
+                        <span>Student Dashboard</span>
+                        <span className="campus-avatar">JD</span>
+                      </div>
+
+                      <div className="campus-welcome">
+                        <span>MONDAY, 14 DECEMBER</span>
+                        <h4>Welcome back, John!</h4>
+                        <p>Here's what's happening on campus.</p>
+                      </div>
+
+                      <div className="campus-stats">
+                        <div><span>COURSES</span><strong>06</strong></div>
+                        <div><span>ATTENDANCE</span><strong>92%</strong></div>
+                        <div><span>ASSIGNMENTS</span><strong>04</strong></div>
+                      </div>
+
+                      <div className="campus-lower">
+                        <div className="campus-panel">
+                          <strong>Today's Schedule</strong>
+                          <span>09:00 AM · Computer Science</span>
+                          <span>11:30 AM · Mathematics</span>
+                        </div>
+                        <div className="campus-panel campus-deadline">
+                          <strong>Upcoming</strong>
+                          <span>Project submission</span>
+                          <b>Due tomorrow</b>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                ) : p.name === "Forma Store" ? (
+                  <div className="forma-store">
+                    <div className="forma-header">
+                      <strong>FORMA</strong>
+                      <span>NEW ARRIVALS</span>
+                      <span>COLLECTIONS</span>
+                      <span className="forma-cart">BAG (02)</span>
+                    </div>
+
+                    <div className="forma-hero">
+                      <div>
+                        <span>THE NEW COLLECTION</span>
+                        <h4>Designed for<br />everyday living.</h4>
+                        <p>Discover pieces that make a statement.</p>
+                        <b>EXPLORE COLLECTION ↗</b>
+                      </div>
+                      <div className="forma-feature">
+                        <div className="forma-product-shape" />
+                        <span>FORMA / OBJECT 01</span>
+                      </div>
+                    </div>
+
+                    <div className="forma-bottom">
+                      <span>CURATED FOR YOU</span>
+                      <span>01 — 04</span>
+                    </div>
+                  </div>
+
+                ) : (
+                  <div className="routeflow">
+                    <div className="route-header">
+                      <strong>ROUTEFLOW</strong>
+                      <span>DELIVERY TRACKING</span>
+                    </div>
+
+                    <div className="route-map">
+                      <div className="route-road road-one" />
+                      <div className="route-road road-two" />
+                      <div className="route-road road-three" />
+                      <div className="route-path" />
+                      <div className="route-pin pickup">A</div>
+                      <div className="route-pin destination">B</div>
+                      <div className="route-rider">●</div>
+                      <span className="route-map-label">LIVE LOCATION</span>
+                    </div>
+
+                    <div className="route-details">
+                      <div>
+                        <span>ESTIMATED ARRIVAL</span>
+                        <strong>12:45 PM</strong>
+                      </div>
+                      <span className="route-status">ON THE WAY</span>
+                    </div>
+
+                    <div className="route-progress">
+                      <i />
+                      <i />
+                      <i />
+                      <i />
+                    </div>
+
+                    <div className="route-footer">
+                      <span>YOUR DELIVERY PARTNER</span>
+                      <strong>Alex Morgan · Driver</strong>
+                    </div>
+                  </div>
+                )}
+
+
+
+                <span className="project-arrow">
+                  <ArrowUpRight size={19} />
+                </span>
+              </div>
+
+              <div className="project-meta">
+                <span>{p.type}</span>
+                <span className="concept-label">{p.status}</span>
+              </div>
+              <h3>{p.name}</h3>
+              <p>{p.desc}</p>
+            </article>
+          ))}
+        </div>
       </section>
+
 
 
       <section className="products section-wrap" id="products">
