@@ -461,9 +461,7 @@ export default function Home() {
           <p className="form-feedback">
             Thank you! Your inquiry has been sent successfully. We'll get back to you soon.
           </p>
-        )}<span className="form-privacy">
-            Your information is submitted securely through Formspree and used only to respond to your inquiry.
-          </span></form>
+        )}</form>
       </section>
 
       <footer className="footer section-wrap"><div className="footer-top"><a className="brand" href="#home" aria-label="FAXORA home">
