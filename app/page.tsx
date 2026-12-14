@@ -65,8 +65,23 @@ export default function Home() {
       <section className="hero section-wrap" id="home">
         <div className="hero-copy">
           <div className="eyebrow"><span className="pulse" /> INDEPENDENT DIGITAL STUDIO <span className="eyebrow-line" /></div>
-          <h1>Ideas into<br /><span className="gradient-text">digital impact.</span></h1>
-          <p className="hero-lead">We design and build digital experiences that help ambitious businesses move forward.</p>
+          <h1>
+            We build digital
+            <br />
+            <span className="gradient-text">experiences</span>
+            <br />
+            that move you forward.
+          </h1>
+
+          <p className="hero-lead">
+            Websites, mobile apps and custom software designed to help your business grow.
+          </p>
+
+          <div className="hero-services">
+            <span>WEB DEVELOPMENT</span>
+            <span>MOBILE APPS</span>
+            <span>CUSTOM SOFTWARE</span>
+          </div>
           <div className="hero-actions"><a className="button button-primary" href="#contact">Let&apos;s talk <ArrowUpRight size={17} /></a><a className="text-link" href="#work">Explore our work <span>↓</span></a></div>
           <div className="hero-note"><span className="note-line" /> Thoughtful design. Useful technology. Real progress.</div>
         </div>
