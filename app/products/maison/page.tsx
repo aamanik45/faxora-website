@@ -66,7 +66,8 @@ export default function MaisonProductPage() {
           </p>
 
           <div className="mp-actions">
-            <a href="https://faxora-maison-demo-1in5-psi.vercel.app/" target="_blank" rel="noreferrer" className="mp-primary">
+            <a href="https://faxora-maison-demo-1in5-psi.vercel.app/"
+              target="_blank" rel="noreferrer" className="mp-primary">
               Explore live demo <ArrowUpRight size={17} />
             </a>
             <Link href="/#contact" className="mp-secondary">

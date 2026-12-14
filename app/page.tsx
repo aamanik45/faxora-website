@@ -26,7 +26,7 @@ export default function Home() {
     e.preventDefault();
     const subject = encodeURIComponent(`Project inquiry — ${form.service}`);
     const body = encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\nService: ${form.service}\nBudget: ${form.budget}\n\nProject details:\n${form.message}`);
-    window.location.href = `mailto:hello@faxora.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:faxora.official@gmail.com?subject=${subject}&body=${body}`;
     setSent(true);
   }
 
@@ -156,7 +156,7 @@ export default function Home() {
 
                 <a
                   className="button button-primary"
-                  href="http://localhost:5173"
+                  href="https://faxora-maison-demo-1in5-psi.vercel.app/"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -205,7 +205,7 @@ export default function Home() {
       <section className="approach section-wrap"><div className="approach-panel"><div className="section-kicker">05 / HOW WE WORK</div><div className="approach-layout"><h2>Small studio.<br /><span className="gradient-text">Big-picture thinking.</span></h2><div className="approach-copy"><p>We believe great outcomes come from clear communication, considered decisions and a genuine focus on the people using what we build.</p><div className="approach-points"><div><CheckCircle2 size={17} /> Clear, collaborative process</div><div><CheckCircle2 size={17} /> Quality from day one</div><div><CheckCircle2 size={17} /> Built to grow with you</div></div></div></div><div className="approach-decoration">F<span>.</span></div></div></section>
 
       <section className="contact section-wrap" id="contact">
-        <div className="contact-heading"><div className="section-kicker">06 / LET&apos;S BUILD SOMETHING</div><h2>Have an idea?<br /><span className="gradient-text">Let&apos;s make it real.</span></h2><p>Tell us what you&apos;re thinking. Whether it&apos;s a new website, an app or a product idea, we&apos;d love to hear about it.</p><div className="contact-direct"><Mail size={17} /><span>hello@faxora.com</span><span className="email-note">Replace with your business email before launch</span></div></div>
+        <div className="contact-heading"><div className="section-kicker">06 / LET&apos;S BUILD SOMETHING</div><h2>Have an idea?<br /><span className="gradient-text">Let&apos;s make it real.</span></h2><p>Tell us what you&apos;re thinking. Whether it&apos;s a new website, an app or a product idea, we&apos;d love to hear about it.</p><div className="contact-direct"><Mail size={17} /><span>faxora.official@gmail.com</span><span className="email-note">Replace with your business email before launch</span></div></div>
         <form className="contact-form" onSubmit={submitInquiry}><div className="form-title">Tell us about your project <MoveUpRight size={18} /></div><label>Your name<input required value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} placeholder="e.g. Alex Morgan" /></label><label>Email address<input required type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })} placeholder="you@company.com" /></label><label>What do you need?<select value={form.service} onChange={e => setForm({ ...form, service: e.target.value })}><option>Website / Web application</option><option>Mobile application</option><option>Digital product / SaaS</option><option>Cloud / Backend development</option><option>UI/UX design</option><option>Something else</option></select></label><label>Estimated budget<select value={form.budget} onChange={e => setForm({ ...form, budget: e.target.value })}><option>Not sure yet</option><option>Under ৳10,000</option><option>৳10,000–৳30,000</option><option>৳30,000–৳75,000</option><option>৳75,000+</option><option>$100–$500</option><option>$500–$1,500</option><option>$1,500+</option></select></label><label>Tell us a little more<textarea required rows={4} value={form.message} onChange={e => setForm({ ...form, message: e.target.value })} placeholder="A little about your idea, goals and timeline..." /></label><button className="button button-primary form-submit" type="submit">Send project inquiry <ArrowUpRight size={17} /></button>{sent && <p className="form-feedback">Your email app should open with your inquiry. This form currently uses email; connect a form service before launch for direct website submissions.</p>}<span className="form-privacy">This demo opens your email app. No information is stored on this website.</span></form>
       </section>
 
