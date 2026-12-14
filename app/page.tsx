@@ -141,6 +141,7 @@ export default function Home() {
               height={180}
               priority
               className="hero-brand-logo"
+              style={{ height: "auto" }}
             />
           </div>
           <div className="float-card card-top"><Sparkles size={15} /><span>Ideas, engineered.</span></div>
