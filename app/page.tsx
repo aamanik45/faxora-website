@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { ArrowUpRight, Menu, X, Code2, Smartphone, Boxes, Cloud, Sparkles, MoveUpRight, CheckCircle2, Mail, Globe2, Layers3 } from "lucide-react";
 
 const services = [
@@ -34,7 +35,16 @@ export default function Home() {
     <main>
       <div className="ambient ambient-one" /><div className="ambient ambient-two" />
       <header className="header">
-        <a className="brand" href="#home" aria-label="FAXORA home"><span className="brand-mark">F</span><span>FAXORA<span className="brand-dot">.</span></span></a>
+        <a className="brand" href="#home" aria-label="FAXORA home">
+          <Image
+            src="/faxora-logo.png"
+            alt="FAXORA"
+            width={160}
+            height={60}
+            priority
+            className="brand-logo"
+          />
+        </a>
         <nav className={menuOpen ? "nav nav-open" : "nav"}>
           {[
             ["Services", "#services"],
@@ -209,7 +219,15 @@ export default function Home() {
         <form className="contact-form" onSubmit={submitInquiry}><div className="form-title">Tell us about your project <MoveUpRight size={18} /></div><label>Your name<input required value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} placeholder="e.g. Alex Morgan" /></label><label>Email address<input required type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })} placeholder="you@company.com" /></label><label>What do you need?<select value={form.service} onChange={e => setForm({ ...form, service: e.target.value })}><option>Website / Web application</option><option>Mobile application</option><option>Digital product / SaaS</option><option>Cloud / Backend development</option><option>UI/UX design</option><option>Something else</option></select></label><label>Estimated budget<select value={form.budget} onChange={e => setForm({ ...form, budget: e.target.value })}><option>Not sure yet</option><option>Under ৳10,000</option><option>৳10,000–৳30,000</option><option>৳30,000–৳75,000</option><option>৳75,000+</option><option>$100–$500</option><option>$500–$1,500</option><option>$1,500+</option></select></label><label>Tell us a little more<textarea required rows={4} value={form.message} onChange={e => setForm({ ...form, message: e.target.value })} placeholder="A little about your idea, goals and timeline..." /></label><button className="button button-primary form-submit" type="submit">Send project inquiry <ArrowUpRight size={17} /></button>{sent && <p className="form-feedback">Your email app should open with your inquiry. This form currently uses email; connect a form service before launch for direct website submissions.</p>}<span className="form-privacy">This demo opens your email app. No information is stored on this website.</span></form>
       </section>
 
-      <footer className="footer section-wrap"><div className="footer-top"><a className="brand" href="#home"><span className="brand-mark">F</span><span>FAXORA<span className="brand-dot">.</span></span></a><p>Build. Innovate. Grow.</p><a className="back-top" href="#home">BACK TO TOP ↑</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} FAXORA. All rights reserved.</span><span><Globe2 size={13} /> Bangladesh · Available worldwide</span><span>Independent digital studio</span></div></footer>
+      <footer className="footer section-wrap"><div className="footer-top"><a className="brand" href="#home" aria-label="FAXORA home">
+        <Image
+          src="/faxora-logo.png"
+          alt="FAXORA"
+          width={160}
+          height={60}
+          className="brand-logo"
+        />
+      </a><p>Build. Innovate. Grow.</p><a className="back-top" href="#home">BACK TO TOP ↑</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} FAXORA. All rights reserved.</span><span><Globe2 size={13} /> Bangladesh · Available worldwide</span><span>Independent digital studio</span></div></footer>
     </main>
   );
 }
