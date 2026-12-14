@@ -851,9 +851,14 @@ select {
 
 .form-privacy,
 .form-feedback {
-    font-size: 9px;
-    color: #77869e;
-    line-height: 1.6
+    font-size: 13px;
+    color: #4ade80;
+    line-height: 1.6;
+    margin-top: 12px;
+    padding: 12px 14px;
+    background: rgba(74, 222, 128, 0.08);
+    border: 1px solid rgba(74, 222, 128, 0.2);
+    border-radius: 8px;
 }
 
 .form-feedback {

@@ -67,12 +67,42 @@ export default function Home() {
   const [form, setForm] = useState({ name: "", email: "", service: "Website / Web application", budget: "Not sure yet", message: "" });
   const closeMenu = () => setMenuOpen(false);
 
-  function submitInquiry(e: React.FormEvent<HTMLFormElement>) {
+
+  async function submitInquiry(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const subject = encodeURIComponent(`Project inquiry — ${form.service}`);
-    const body = encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\nService: ${form.service}\nBudget: ${form.budget}\n\nProject details:\n${form.message}`);
-    window.location.href = `mailto:faxora.official@gmail.com?subject=${subject}&body=${body}`;
-    setSent(true);
+    setSent(false);
+
+    try {
+      const response = await fetch("https://formspree.io/f/xwlbbvyd", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          service: form.service,
+          budget: form.budget,
+          message: form.message,
+        }),
+      });
+
+      if (response.ok) {
+        setSent(true);
+        setForm({
+          name: "",
+          email: "",
+          service: "Website / Web application",
+          budget: "Not sure yet",
+          message: "",
+        });
+      } else {
+        alert("Your inquiry could not be sent. Please try again.");
+      }
+    } catch {
+      alert("Connection error. Please try again.");
+    }
   }
 
   return (
@@ -427,7 +457,13 @@ export default function Home() {
 
       <section className="contact section-wrap" id="contact">
         <div className="contact-heading"><div className="section-kicker">06 / LET&apos;S BUILD SOMETHING</div><h2>Have an idea?<br /><span className="gradient-text">Let&apos;s make it real.</span></h2><p>Tell us what you&apos;re thinking. Whether it&apos;s a new website, an app or a product idea, we&apos;d love to hear about it.</p><div className="contact-direct"><Mail size={17} /><span>faxora.official@gmail.com</span></div></div>
-        <form className="contact-form" onSubmit={submitInquiry}><div className="form-title">Tell us about your project <MoveUpRight size={18} /></div><label>Your name<input required value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} placeholder="e.g. Alex Morgan" /></label><label>Email address<input required type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })} placeholder="you@company.com" /></label><label>What do you need?<select value={form.service} onChange={e => setForm({ ...form, service: e.target.value })}><option>Website / Web application</option><option>Mobile application</option><option>Digital product / SaaS</option><option>Cloud / Backend development</option><option>UI/UX design</option><option>Something else</option></select></label><label>Estimated budget<select value={form.budget} onChange={e => setForm({ ...form, budget: e.target.value })}><option>Not sure yet</option><option>Under ৳10,000</option><option>৳10,000–৳30,000</option><option>৳30,000–৳75,000</option><option>৳75,000+</option><option>$100–$500</option><option>$500–$1,500</option><option>$1,500+</option></select></label><label>Tell us a little more<textarea required rows={4} value={form.message} onChange={e => setForm({ ...form, message: e.target.value })} placeholder="A little about your idea, goals and timeline..." /></label><button className="button button-primary form-submit" type="submit">Send project inquiry <ArrowUpRight size={17} /></button>{sent && <p className="form-feedback">Your email app should open with your inquiry. This form currently uses email; connect a form service before launch for direct website submissions.</p>}<span className="form-privacy">This demo opens your email app. No information is stored on this website.</span></form>
+        <form className="contact-form" onSubmit={submitInquiry}><div className="form-title">Tell us about your project <MoveUpRight size={18} /></div><label>Your name<input required value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} placeholder="e.g. Alex Morgan" /></label><label>Email address<input required type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })} placeholder="you@company.com" /></label><label>What do you need?<select value={form.service} onChange={e => setForm({ ...form, service: e.target.value })}><option>Website / Web application</option><option>Mobile application</option><option>Digital product / SaaS</option><option>Cloud / Backend development</option><option>UI/UX design</option><option>Something else</option></select></label><label>Estimated budget<select value={form.budget} onChange={e => setForm({ ...form, budget: e.target.value })}><option>Not sure yet</option><option>Under ৳10,000</option><option>৳10,000–৳30,000</option><option>৳30,000–৳75,000</option><option>৳75,000+</option><option>$100–$500</option><option>$500–$1,500</option><option>$1,500+</option></select></label><label>Tell us a little more<textarea required rows={4} value={form.message} onChange={e => setForm({ ...form, message: e.target.value })} placeholder="A little about your idea, goals and timeline..." /></label><button className="button button-primary form-submit" type="submit">Send project inquiry <ArrowUpRight size={17} /></button>{sent && (
+          <p className="form-feedback">
+            Thank you! Your inquiry has been sent successfully. We'll get back to you soon.
+          </p>
+        )}<span className="form-privacy">
+            Your information is submitted securely through Formspree and used only to respond to your inquiry.
+          </span></form>
       </section>
 
       <footer className="footer section-wrap"><div className="footer-top"><a className="brand" href="#home" aria-label="FAXORA home">
