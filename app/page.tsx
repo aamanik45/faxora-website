@@ -141,7 +141,14 @@ export default function Home() {
       </section>
 
       <section className="work section-wrap" id="work">
-        <div className="section-heading"><div><div className="section-kicker">03 / SELECTED WORK</div><h2>Made to make<br /><span className="muted-gradient">a difference.</span></h2></div><p>A glimpse of the kinds of digital experiences we love creating. These are concept explorations as we build our portfolio.</p></div>
+        <div className="section-heading"><div><div className="section-kicker">03 / SELECTED WORK</div><h2>
+          Ideas brought<br />
+          <span className="muted-gradient">to life.</span>
+        </h2></div><p>
+            Explore our creative direction through selected concept projects.
+            Each one demonstrates how we approach design, technology and
+            meaningful digital experiences.
+          </p></div>
         <div className="project-grid">{projects.map(p => <article className="project-card" key={p.name}><div className={`project-visual ${p.cls}`}><div className="project-window"><div className="window-dots"><i /><i /><i /></div><div className="mock-brand">{p.mark}</div><div className="mock-lines"><i /><i /><i /></div><div className="mock-blocks"><i /><i /><i /></div></div><span className="project-arrow"><ArrowUpRight size={19} /></span></div><div className="project-meta"><span>{p.type}</span><span className="concept-label">{p.status}</span></div><h3>{p.name}</h3><p>{p.desc}</p></article>)}</div>
       </section>
 

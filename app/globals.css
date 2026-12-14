@@ -558,16 +558,24 @@ select {
     overflow: hidden
 }
 
+/* FAXORA portfolio visual themes */
+
 .project-blue {
-    background: radial-gradient(circle at 50% 40%, #1a5d91, #10243f 65%, #0b1528)
+    background:
+        radial-gradient(circle at 50% 35%, rgba(168, 85, 247, 0.38), transparent 48%),
+        linear-gradient(145deg, #211039, #120b20 65%, #090610);
 }
 
 .project-violet {
-    background: radial-gradient(circle at 50% 40%, #61449d, #292344 70%, #17182a)
+    background:
+        radial-gradient(circle at 50% 35%, rgba(192, 132, 252, 0.35), transparent 48%),
+        linear-gradient(145deg, #301447, #190c2b 65%, #0b0712);
 }
 
 .project-cyan {
-    background: radial-gradient(circle at 50% 40%, #147b91, #12394b 65%, #0b1b2a)
+    background:
+        radial-gradient(circle at 50% 35%, rgba(124, 58, 237, 0.4), transparent 48%),
+        linear-gradient(145deg, #24104a, #130c2b 65%, #080610);
 }
 
 .project-window {
@@ -1368,4 +1376,89 @@ select {
 .service-card .tag-list span {
     border-color: rgba(168, 85, 247, 0.2);
     background: rgba(139, 61, 255, 0.07);
+}
+
+/* Premium portfolio mockup styling */
+
+.project-window {
+    position: relative;
+    background: rgba(17, 10, 30, 0.94);
+    border: 1px solid rgba(196, 148, 255, 0.3);
+    border-radius: 14px;
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(15px);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.project-card:hover .project-window {
+    transform: translateY(-5px) scale(1.025);
+    box-shadow: 0 25px 65px rgba(139, 61, 255, 0.2);
+}
+
+.window-dots i {
+    background: #a855f7;
+    box-shadow: 0 0 8px rgba(168, 85, 247, 0.55);
+}
+
+.mock-brand {
+    color: #e9d5ff;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+}
+
+.mock-lines i {
+    background: linear-gradient(90deg,
+            rgba(196, 148, 255, 0.65),
+            rgba(196, 148, 255, 0.08));
+    border-radius: 20px;
+}
+
+.mock-blocks i {
+    background: linear-gradient(145deg,
+            rgba(139, 61, 255, 0.3),
+            rgba(30, 15, 48, 0.9));
+    border: 1px solid rgba(168, 85, 247, 0.18);
+    border-radius: 8px;
+}
+
+.mock-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 17px;
+}
+
+.mock-brand span {
+    font-size: 8px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #b58be8;
+}
+
+/* FAXORA portfolio card interactions */
+
+.project-card {
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-visual {
+    overflow: hidden;
+    border: 1px solid rgba(168, 85, 247, 0.18);
+    border-radius: 18px;
+}
+
+.project-arrow {
+    background: rgba(139, 61, 255, 0.2);
+    border: 1px solid rgba(196, 148, 255, 0.3);
+    color: #e9d5ff;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.project-card:hover .project-arrow {
+    transform: translate(4px, -4px);
+    background: rgba(139, 61, 255, 0.45);
 }
