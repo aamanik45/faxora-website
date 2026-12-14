@@ -1,15 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
+
 :root {
-    --bg: #532e8f;
-    --panel: #714099;
-    --text: #f4f6fb;
-    --muted: #9aa6bd;
-    --line: rgba(164, 184, 220, .14);
-    --blue: #36b9ff;
-    --violet: #8b65ff
+    --bg: #08050e;
+    --panel: #110b1c;
+    --text: #f7f2ff;
+    --muted: #aaa0bd;
+    --line: rgba(170, 105, 255, .16);
+    --blue: #a855f7;
+    --violet: #8b3dff;
 }
+
 
 * {
     box-sizing: border-box;
