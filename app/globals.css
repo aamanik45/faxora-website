@@ -1932,3 +1932,41 @@ select {
     font-size: 8px;
     color: #d5e5ef;
 }
+
+/* WhatsApp Floating Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 20px;
+    border-radius: 50px;
+    background: #25D366;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.3);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(37, 211, 102, 0.4);
+}
+
+.whatsapp-icon {
+    font-size: 21px;
+    line-height: 1;
+}
+
+@media (max-width: 600px) {
+    .whatsapp-float {
+        bottom: 18px;
+        right: 16px;
+        padding: 12px 16px;
+    }
+}

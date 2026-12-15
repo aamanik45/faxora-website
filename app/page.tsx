@@ -473,6 +473,16 @@ export default function Home() {
           className="brand-logo"
         />
       </a><p>Build. Innovate. Grow.</p><a className="back-top" href="#home">BACK TO TOP ↑</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} FAXORA. All rights reserved.</span><span><Globe2 size={13} /> Bangladesh · Available worldwide</span><span>Independent digital studio</span></div></footer>
+      <a
+        href="https://wa.me/8801516564185?text=Hi%20FAXORA!%20I'm%20interested%20in%20your%20services."
+        className="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with FAXORA on WhatsApp"
+      >
+        <span className="whatsapp-icon">◉</span>
+        <span>Chat with us</span>
+      </a>
     </main>
   );
 }
